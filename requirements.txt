@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+httpx
+python-jose[cryptography]
+passlib[bcrypt]
+sqlalchemy
+streamlit
+pandas
